@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220">
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 18px;
+      fill: #c9d1d9;
+    }
+    .prompt { fill: #3fb950; }
+  </style>
+  <defs>
+    <clipPath id="row1" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="58" width="0" height="26">
+        <animate attributeName="width" begin=".15s" dur=".65s" calcMode="discrete" values="0;11;22;33;44;55;66;77;88;99;110" keyTimes="0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="row2" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="86" width="0" height="26">
+        <animate attributeName="width" begin=".95s" dur=".32s" calcMode="discrete" values="0;11;22;33;44" keyTimes="0;0.25;0.5;0.75;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="row3" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="114" width="0" height="26">
+        <animate attributeName="width" begin="1.75s" dur=".70s" calcMode="discrete" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187" keyTimes="0;0.058823529;0.117647059;0.176470588;0.235294118;0.294117647;0.352941176;0.411764706;0.470588235;0.529411765;0.588235294;0.647058824;0.705882353;0.764705882;0.823529412;0.882352941;0.941176471;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="row4" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="142" width="0" height="26">
+        <animate attributeName="width" begin="2.55s" dur=".72s" calcMode="discrete" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231;242;253;264;275;286;297;308;319;330" keyTimes="0;0.033333333;0.066666667;0.1;0.133333333;0.166666667;0.2;0.233333333;0.266666667;0.3;0.333333333;0.366666667;0.4;0.433333333;0.466666667;0.5;0.533333333;0.566666667;0.6;0.633333333;0.666666667;0.7;0.733333333;0.766666667;0.8;0.833333333;0.866666667;0.9;0.933333333;0.966666667;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="row5" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="170" width="0" height="26">
+        <animate attributeName="width" begin="3.35s" dur=".24s" calcMode="discrete" values="0;11;22;33;44" keyTimes="0;0.25;0.5;0.75;1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="219" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 43H839" stroke="#30363d"/>
+  <circle cx="23" cy="23" r="6" fill="#ff5f56"/>
+  <circle cx="43" cy="23" r="6" fill="#ffbd2e"/>
+  <circle cx="63" cy="23" r="6" fill="#27c93f"/>
+  <text x="420" y="29" text-anchor="middle" style="fill: #8b949e">naji@dev: ~</text>
+  <text x="24" y="77" clip-path="url(#row1)" xml:space="preserve"><tspan class="prompt">~ $ </tspan><tspan>whoami</tspan></text>
+  <text x="24" y="105" clip-path="url(#row2)" style="fill: #58a6ff; font-weight: bold">naji</text>
+  <text x="24" y="133" clip-path="url(#row3)" xml:space="preserve"><tspan class="prompt">~ $ </tspan><tspan>cat focus.txt</tspan></text>
+  <text x="24" y="161" clip-path="url(#row4)" style="fill: #d2a8ff">TypeScript · Rust · automation</text>
+  <text x="24" y="189" clip-path="url(#row5)" xml:space="preserve"><tspan class="prompt">~ $ </tspan></text>
+  <g visibility="hidden">
+    <set attributeName="visibility" to="visible" begin="3.59s" fill="freeze"/>
+    <rect x="68" y="174" width="11" height="18" fill="#c9d1d9">
+      <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" begin="3.59s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -15,10 +15,10 @@
 </p>
 
 <!--
-  metrics/languages.svg is regenerated weekly by .github/workflows/metrics.yml
-  (scripts/languages.py, read-only token). It sums language bytes over every owned
-  repository, private ones included, and shows only language names and percentages.
-  Until the first run it is a placeholder, so nothing renders broken.
+  metrics/languages.svg is generated weekly by a local job that runs
+  scripts/languages.py and commits the result. It sums language bytes over every
+  owned repository, private ones included, and shows only language names and
+  rounded percentages. No repository names.
 -->
 <p align="center">
   <img src="metrics/languages.svg" alt="Language distribution across all repositories" width="100%">

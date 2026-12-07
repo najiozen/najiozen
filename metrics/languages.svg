@@ -10,37 +10,37 @@
   <circle cx="30" cy="107" r="5" fill="#3178c6"/>
   <text x="44" y="112">TypeScript</text>
   <rect x="210" y="101" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="101" width="399.6" height="10" rx="5" fill="#3178c6"/>
-  <text x="816" y="112" text-anchor="end" class="muted">77%</text>
+  <rect x="210" y="101" width="349.3" height="10" rx="5" fill="#3178c6"/>
+  <text x="816" y="112" text-anchor="end" class="muted">67%</text>
   <circle cx="30" cy="137" r="5" fill="#dea584"/>
   <text x="44" y="142">Rust</text>
   <rect x="210" y="131" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="131" width="71.2" height="10" rx="5" fill="#dea584"/>
-  <text x="816" y="142" text-anchor="end" class="muted">14%</text>
-  <circle cx="30" cy="167" r="5" fill="#f1e05a"/>
-  <text x="44" y="172">JavaScript</text>
+  <rect x="210" y="131" width="127.3" height="10" rx="5" fill="#dea584"/>
+  <text x="816" y="142" text-anchor="end" class="muted">24%</text>
+  <circle cx="30" cy="167" r="5" fill="#663399"/>
+  <text x="44" y="172">CSS</text>
   <rect x="210" y="161" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="161" width="13.5" height="10" rx="5" fill="#f1e05a"/>
-  <text x="816" y="172" text-anchor="end" class="muted">3%</text>
-  <circle cx="30" cy="197" r="5" fill="#663399"/>
-  <text x="44" y="202">CSS</text>
+  <rect x="210" y="161" width="11.0" height="10" rx="5" fill="#663399"/>
+  <text x="816" y="172" text-anchor="end" class="muted">2%</text>
+  <circle cx="30" cy="197" r="5" fill="#f1e05a"/>
+  <text x="44" y="202">JavaScript</text>
   <rect x="210" y="191" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="191" width="9.9" height="10" rx="5" fill="#663399"/>
+  <rect x="210" y="191" width="11.0" height="10" rx="5" fill="#f1e05a"/>
   <text x="816" y="202" text-anchor="end" class="muted">2%</text>
   <circle cx="30" cy="227" r="5" fill="#336790"/>
   <text x="44" y="232">PLpgSQL</text>
   <rect x="210" y="221" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="221" width="9.6" height="10" rx="5" fill="#336790"/>
-  <text x="816" y="232" text-anchor="end" class="muted">2%</text>
+  <rect x="210" y="221" width="7.6" height="10" rx="5" fill="#336790"/>
+  <text x="816" y="232" text-anchor="end" class="muted">1%</text>
   <circle cx="30" cy="257" r="5" fill="#3572A5"/>
   <text x="44" y="262">Python</text>
   <rect x="210" y="251" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="251" width="8.3" height="10" rx="5" fill="#3572A5"/>
-  <text x="816" y="262" text-anchor="end" class="muted">2%</text>
+  <rect x="210" y="251" width="6.8" height="10" rx="5" fill="#3572A5"/>
+  <text x="816" y="262" text-anchor="end" class="muted">1%</text>
   <circle cx="30" cy="287" r="5" fill="#89e051"/>
   <text x="44" y="292">Shell</text>
   <rect x="210" y="281" width="520" height="10" rx="5" fill="#161b22"/>
-  <rect x="210" y="281" width="6.7" height="10" rx="5" fill="#89e051"/>
+  <rect x="210" y="281" width="5.5" height="10" rx="5" fill="#89e051"/>
   <text x="816" y="292" text-anchor="end" class="muted">1%</text>
   <circle cx="30" cy="317" r="5" fill="#6e7681"/>
   <text x="44" y="322">Other</text>

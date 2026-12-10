@@ -6,6 +6,10 @@
   I'm naji. I build small, dependable tools that get work done: developer workflows, AI agents and automation.
 </p>
 
+<p align="center">
+  <a href="https://naciozen.com.tr">naciozen.com.tr</a>
+</p>
+
 ## Projects
 
 <table>

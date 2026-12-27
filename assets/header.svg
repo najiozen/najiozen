@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-labelledby="title description">
   <title id="title">naji@dev: ~</title>
-  <desc id="description">naji · TypeScript · Rust · automation. Projects: slipway, studiolo, dowser, roost, conch.</desc>
+  <desc id="description">naji · TypeScript · Rust · automation. Projects: slipway, studiolo, dowser, roost, conch, weir.</desc>
   <defs>
     <clipPath id="whoami" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="61" width="0" height="27">
@@ -42,9 +42,14 @@
         <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="3.02s" dur="0.15s" fill="freeze"/>
       </rect>
     </clipPath>
+    <clipPath id="weir" clipPathUnits="userSpaceOnUse">
+      <rect x="582" y="231" width="0" height="27">
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25" keyTimes="0;0.2;0.4;0.6;0.8;1" begin="3.17s" dur="0.15s" fill="freeze"/>
+      </rect>
+    </clipPath>
     <clipPath id="prompt" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="305" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41" keyTimes="0;0.25;0.5;0.75;1" begin="3.25s" dur="0.2s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41" keyTimes="0;0.25;0.5;0.75;1" begin="3.4s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
@@ -64,7 +69,7 @@
       <text x="582" y="190" textLength="71.75" lengthAdjust="spacingAndGlyphs" fill="#14b8a6" clip-path="url(#dowser)">dowser/</text>
     </g>
     <g font-size="13" fill="#6e7681" visibility="hidden">
-      <set attributeName="visibility" to="visible" begin="3.17s" fill="freeze"/>
+      <set attributeName="visibility" to="visible" begin="3.32s" fill="freeze"/>
       <text x="24" y="216">issue → agent → merge request</text>
       <text x="288" y="216">an AI team in an isometric office</text>
       <text x="582" y="216">human-approved B2B outreach</text>
@@ -72,11 +77,13 @@
     <g font-weight="bold">
       <text x="24" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#ff6b4a" clip-path="url(#roost)">roost/</text>
       <text x="288" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#c084fc" clip-path="url(#conch)">conch/</text>
+      <text x="582" y="250" textLength="51.25" lengthAdjust="spacingAndGlyphs" fill="#2ec4b6" clip-path="url(#weir)">weir/</text>
     </g>
     <g font-size="13" fill="#6e7681" visibility="hidden">
-      <set attributeName="visibility" to="visible" begin="3.17s" fill="freeze"/>
+      <set attributeName="visibility" to="visible" begin="3.32s" fill="freeze"/>
       <text x="24" y="276">Telegram Web media, saved</text>
       <text x="288" y="276">Instagram voice notes, saved</text>
+      <text x="582" y="276">HLS streams, saved as MP4</text>
     </g>
     <text x="24" y="324" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#3fb950" clip-path="url(#prompt)" xml:space="preserve">~ $ </text>
     <g visibility="hidden">

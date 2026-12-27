@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo, dowser, roost and conch" width="100%">
+  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo, dowser, roost, conch and weir" width="100%">
 </p>
 
 <p align="center">
@@ -60,6 +60,16 @@
     <td valign="top">
       <a href="https://github.com/najiozen/conch-instagram-voice-downloader"><b>Conch</b></a><br>
       Chrome extension that saves voice messages from Instagram DMs as audio files.<br>
+      <sub>Chrome extension · Manifest V3 · JavaScript · Apache&#8209;2.0</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/najiozen/weir-hls-video-downloader"><img src="assets/projects/weir.png" alt="Weir logo" width="64" height="64"></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/najiozen/weir-hls-video-downloader"><b>Weir</b></a><br>
+      Chrome extension that saves HLS (m3u8) videos and live streams as MP4.<br>
       <sub>Chrome extension · Manifest V3 · JavaScript · Apache&#8209;2.0</sub>
     </td>
   </tr>

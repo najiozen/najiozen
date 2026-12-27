@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo and dowser" width="100%">
+  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo, dowser, roost and conch" width="100%">
 </p>
 
 <p align="center">
@@ -41,6 +41,26 @@
       <a href="https://github.com/najiozen/dowser"><b>Dowser</b></a><br>
       Self-hosted, human-in-the-loop LinkedIn outreach assistant: AI research, scoring and drafts with an approval queue.<br>
       <sub>Next.js · Prisma · Playwright · Apache&#8209;2.0</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/najiozen/roost-telegram-downloader"><img src="assets/projects/roost.png" alt="Roost logo" width="64" height="64"></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/najiozen/roost-telegram-downloader"><b>Roost</b></a><br>
+      Chrome extension that downloads videos, photos, audio and files from Telegram Web, with no sign-up and no server in between.<br>
+      <sub>Chrome extension · Manifest V3 · JavaScript · Apache&#8209;2.0</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/najiozen/conch-instagram-voice-downloader"><img src="assets/projects/conch.png" alt="Conch logo" width="64" height="64"></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/najiozen/conch-instagram-voice-downloader"><b>Conch</b></a><br>
+      Chrome extension that saves voice messages from Instagram DMs as audio files.<br>
+      <sub>Chrome extension · Manifest V3 · JavaScript · Apache&#8209;2.0</sub>
     </td>
   </tr>
 </table>

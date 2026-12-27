@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-labelledby="title description">
   <title id="title">naji@dev: ~</title>
-  <desc id="description">naji · TypeScript · Rust · automation. Projects: slipway, studiolo, dowser.</desc>
+  <desc id="description">naji · TypeScript · Rust · automation. Projects: slipway, studiolo, dowser, roost, conch.</desc>
   <defs>
     <clipPath id="whoami" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="61" width="0" height="27">
@@ -32,13 +32,23 @@
         <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75" keyTimes="0;0.14285714;0.28571429;0.42857143;0.57142857;0.71428571;0.85714286;1" begin="2.67s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
+    <clipPath id="roost" clipPathUnits="userSpaceOnUse">
+      <rect x="24" y="231" width="0" height="27">
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="2.87s" dur="0.15s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="conch" clipPathUnits="userSpaceOnUse">
+      <rect x="288" y="231" width="0" height="27">
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="3.02s" dur="0.15s" fill="freeze"/>
+      </rect>
+    </clipPath>
     <clipPath id="prompt" clipPathUnits="userSpaceOnUse">
-      <rect x="24" y="245" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41" keyTimes="0;0.25;0.5;0.75;1" begin="2.95s" dur="0.2s" fill="freeze"/>
+      <rect x="24" y="305" width="0" height="27">
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41" keyTimes="0;0.25;0.5;0.75;1" begin="3.25s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="839" height="299" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="839" height="359" rx="12" fill="#0d1117" stroke="#30363d"/>
   <path d="M1 44H839" stroke="#30363d"/>
   <circle cx="24" cy="23" r="6" fill="#ff5f56"/>
   <circle cx="44" cy="23" r="6" fill="#ffbd2e"/>
@@ -54,16 +64,25 @@
       <text x="582" y="190" textLength="71.75" lengthAdjust="spacingAndGlyphs" fill="#14b8a6" clip-path="url(#dowser)">dowser/</text>
     </g>
     <g font-size="13" fill="#6e7681" visibility="hidden">
-      <set attributeName="visibility" to="visible" begin="2.87s" fill="freeze"/>
+      <set attributeName="visibility" to="visible" begin="3.17s" fill="freeze"/>
       <text x="24" y="216">issue → agent → merge request</text>
       <text x="288" y="216">an AI team in an isometric office</text>
       <text x="582" y="216">human-approved B2B outreach</text>
     </g>
-    <text x="24" y="264" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#3fb950" clip-path="url(#prompt)" xml:space="preserve">~ $ </text>
+    <g font-weight="bold">
+      <text x="24" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#ff6b4a" clip-path="url(#roost)">roost/</text>
+      <text x="288" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#c084fc" clip-path="url(#conch)">conch/</text>
+    </g>
+    <g font-size="13" fill="#6e7681" visibility="hidden">
+      <set attributeName="visibility" to="visible" begin="3.17s" fill="freeze"/>
+      <text x="24" y="276">Telegram Web media, saved</text>
+      <text x="288" y="276">Instagram voice notes, saved</text>
+    </g>
+    <text x="24" y="324" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#3fb950" clip-path="url(#prompt)" xml:space="preserve">~ $ </text>
     <g visibility="hidden">
-      <set attributeName="visibility" to="visible" begin="3.15s" fill="freeze"/>
-      <rect x="65" y="249" width="10.25" height="19">
-        <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" begin="3.15s" repeatCount="indefinite"/>
+      <set attributeName="visibility" to="visible" begin="3.45s" fill="freeze"/>
+      <rect x="65" y="309" width="10.25" height="19">
+        <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" begin="3.45s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>

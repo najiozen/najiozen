@@ -4,57 +4,57 @@
   <defs>
     <clipPath id="whoami" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="61" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;102.5" keyTimes="0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9;1" begin="0.15s" dur="0.55s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;132.5" keyTimes="0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9;1" begin="0.15s" dur="0.55s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="identity" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="93" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;102.5;112.75;123;133.25;143.5;153.75;164;174.25;184.5;194.75;205;215.25;225.5;235.75;246;256.25;266.5;276.75;287;297.25;307.5;317.75;328;338.25;348.5;358.75;369;379.25" keyTimes="0;0.02702703;0.05405405;0.08108108;0.10810811;0.13513514;0.16216216;0.18918919;0.21621622;0.24324324;0.27027027;0.2972973;0.32432432;0.35135135;0.37837838;0.40540541;0.43243243;0.45945946;0.48648649;0.51351351;0.54054054;0.56756757;0.59459459;0.62162162;0.64864865;0.67567568;0.7027027;0.72972973;0.75675676;0.78378378;0.81081081;0.83783784;0.86486486;0.89189189;0.91891892;0.94594595;0.97297297;1" begin="0.85s" dur="0.6s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;102.5;112.75;123;133.25;143.5;153.75;164;174.25;184.5;194.75;205;215.25;225.5;235.75;246;256.25;266.5;276.75;287;297.25;307.5;317.75;328;338.25;348.5;358.75;369;409.25" keyTimes="0;0.02702703;0.05405405;0.08108108;0.10810811;0.13513514;0.16216216;0.18918919;0.21621622;0.24324324;0.27027027;0.2972973;0.32432432;0.35135135;0.37837838;0.40540541;0.43243243;0.45945946;0.48648649;0.51351351;0.54054054;0.56756757;0.59459459;0.62162162;0.64864865;0.67567568;0.7027027;0.72972973;0.75675676;0.78378378;0.81081081;0.83783784;0.86486486;0.89189189;0.91891892;0.94594595;0.97297297;1" begin="0.85s" dur="0.6s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="projects" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="131" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;102.5;112.75;123;133.25;143.5;153.75;164;174.25" keyTimes="0;0.05882353;0.11764706;0.17647059;0.23529412;0.29411765;0.35294118;0.41176471;0.47058824;0.52941176;0.58823529;0.64705882;0.70588235;0.76470588;0.82352941;0.88235294;0.94117647;1" begin="1.55s" dur="0.58s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25;102.5;112.75;123;133.25;143.5;153.75;164;204.25" keyTimes="0;0.05882353;0.11764706;0.17647059;0.23529412;0.29411765;0.35294118;0.41176471;0.47058824;0.52941176;0.58823529;0.64705882;0.70588235;0.76470588;0.82352941;0.88235294;0.94117647;1" begin="1.55s" dur="0.58s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="slipway" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="171" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" begin="2.25s" dur="0.2s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;112" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" begin="2.25s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="studiolo" clipPathUnits="userSpaceOnUse">
       <rect x="288" y="171" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25" keyTimes="0;0.11111111;0.22222222;0.33333333;0.44444444;0.55555556;0.66666667;0.77777778;0.88888889;1" begin="2.45s" dur="0.22s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;122.25" keyTimes="0;0.11111111;0.22222222;0.33333333;0.44444444;0.55555556;0.66666667;0.77777778;0.88888889;1" begin="2.45s" dur="0.22s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="dowser" clipPathUnits="userSpaceOnUse">
       <rect x="582" y="171" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75" keyTimes="0;0.14285714;0.28571429;0.42857143;0.57142857;0.71428571;0.85714286;1" begin="2.67s" dur="0.2s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;101.75" keyTimes="0;0.14285714;0.28571429;0.42857143;0.57142857;0.71428571;0.85714286;1" begin="2.67s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="roost" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="231" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="2.87s" dur="0.15s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;91.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="2.87s" dur="0.15s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="conch" clipPathUnits="userSpaceOnUse">
       <rect x="288" y="231" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="3.02s" dur="0.15s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;91.5" keyTimes="0;0.16666667;0.33333333;0.5;0.66666667;0.83333333;1" begin="3.02s" dur="0.15s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="weir" clipPathUnits="userSpaceOnUse">
       <rect x="582" y="231" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25" keyTimes="0;0.2;0.4;0.6;0.8;1" begin="3.17s" dur="0.15s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;81.25" keyTimes="0;0.2;0.4;0.6;0.8;1" begin="3.17s" dur="0.15s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="mainstay" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="291" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;92.25" keyTimes="0;0.11111111;0.22222222;0.33333333;0.44444444;0.55555556;0.66666667;0.77777778;0.88888889;1" begin="3.32s" dur="0.22s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41;51.25;61.5;71.75;82;122.25" keyTimes="0;0.11111111;0.22222222;0.33333333;0.44444444;0.55555556;0.66666667;0.77777778;0.88888889;1" begin="3.32s" dur="0.22s" fill="freeze"/>
       </rect>
     </clipPath>
     <clipPath id="prompt" clipPathUnits="userSpaceOnUse">
       <rect x="24" y="365" width="0" height="27">
-        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;41" keyTimes="0;0.25;0.5;0.75;1" begin="3.62s" dur="0.2s" fill="freeze"/>
+        <animate attributeName="width" calcMode="discrete" values="0;10.25;20.5;30.75;71" keyTimes="0;0.25;0.5;0.75;1" begin="3.62s" dur="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
@@ -65,13 +65,13 @@
   <circle cx="64" cy="23" r="6" fill="#27c93f"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#c9d1d9">
     <text x="420" y="29" text-anchor="middle" fill="#8b949e">naji@dev: ~</text>
-    <text x="24" y="80" textLength="102.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#whoami)" xml:space="preserve"><tspan fill="#3fb950">~ $ </tspan><tspan>whoami</tspan></text>
-    <text x="24" y="112" textLength="358.75" lengthAdjust="spacingAndGlyphs" clip-path="url(#identity)" xml:space="preserve"><tspan fill="#58a6ff" font-weight="bold">naji</tspan><tspan fill="#8b949e"> · TypeScript · Rust · automation</tspan></text>
-    <text x="24" y="150" textLength="174.25" lengthAdjust="spacingAndGlyphs" clip-path="url(#projects)" xml:space="preserve"><tspan fill="#3fb950">~ $ </tspan><tspan>ls ~/projects</tspan></text>
+    <text x="24" y="80" textLength="102.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#whoami)" xml:space="preserve" visibility="hidden"><set attributeName="visibility" to="visible" begin="0.205s" fill="freeze"/><tspan fill="#3fb950">~ $ </tspan><tspan>whoami</tspan></text>
+    <text x="24" y="112" textLength="358.75" lengthAdjust="spacingAndGlyphs" clip-path="url(#identity)" xml:space="preserve" visibility="hidden"><set attributeName="visibility" to="visible" begin="0.866s" fill="freeze"/><tspan fill="#58a6ff" font-weight="bold">naji</tspan><tspan fill="#8b949e"> · TypeScript · Rust · automation</tspan></text>
+    <text x="24" y="150" textLength="174.25" lengthAdjust="spacingAndGlyphs" clip-path="url(#projects)" xml:space="preserve" visibility="hidden"><set attributeName="visibility" to="visible" begin="1.584s" fill="freeze"/><tspan fill="#3fb950">~ $ </tspan><tspan>ls ~/projects</tspan></text>
     <g font-weight="bold">
-      <text x="24" y="190" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#3b82f6" clip-path="url(#slipway)">slipway/</text>
-      <text x="288" y="190" textLength="92.25" lengthAdjust="spacingAndGlyphs" fill="#8b7cf6" clip-path="url(#studiolo)">studiolo/</text>
-      <text x="582" y="190" textLength="71.75" lengthAdjust="spacingAndGlyphs" fill="#14b8a6" clip-path="url(#dowser)">dowser/</text>
+      <text x="24" y="190" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#3b82f6" clip-path="url(#slipway)" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.275s" fill="freeze"/>slipway/</text>
+      <text x="288" y="190" textLength="92.25" lengthAdjust="spacingAndGlyphs" fill="#8b7cf6" clip-path="url(#studiolo)" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.474s" fill="freeze"/>studiolo/</text>
+      <text x="582" y="190" textLength="71.75" lengthAdjust="spacingAndGlyphs" fill="#14b8a6" clip-path="url(#dowser)" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.699s" fill="freeze"/>dowser/</text>
     </g>
     <g font-size="13" fill="#6e7681" visibility="hidden">
       <set attributeName="visibility" to="visible" begin="3.54s" fill="freeze"/>
@@ -80,9 +80,9 @@
       <text x="582" y="216">human-approved B2B outreach</text>
     </g>
     <g font-weight="bold">
-      <text x="24" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#ff6b4a" clip-path="url(#roost)">roost/</text>
-      <text x="288" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#c084fc" clip-path="url(#conch)">conch/</text>
-      <text x="582" y="250" textLength="51.25" lengthAdjust="spacingAndGlyphs" fill="#2ec4b6" clip-path="url(#weir)">weir/</text>
+      <text x="24" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#ff6b4a" clip-path="url(#roost)" visibility="hidden"><set attributeName="visibility" to="visible" begin="2.895s" fill="freeze"/>roost/</text>
+      <text x="288" y="250" textLength="61.5" lengthAdjust="spacingAndGlyphs" fill="#c084fc" clip-path="url(#conch)" visibility="hidden"><set attributeName="visibility" to="visible" begin="3.045s" fill="freeze"/>conch/</text>
+      <text x="582" y="250" textLength="51.25" lengthAdjust="spacingAndGlyphs" fill="#2ec4b6" clip-path="url(#weir)" visibility="hidden"><set attributeName="visibility" to="visible" begin="3.2s" fill="freeze"/>weir/</text>
     </g>
     <g font-size="13" fill="#6e7681" visibility="hidden">
       <set attributeName="visibility" to="visible" begin="3.54s" fill="freeze"/>
@@ -90,12 +90,12 @@
       <text x="288" y="276">Instagram voice notes, saved</text>
       <text x="582" y="276">HLS streams, saved as MP4</text>
     </g>
-    <text x="24" y="310" textLength="92.25" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="#f26324" clip-path="url(#mainstay)">mainstay/</text>
+    <text x="24" y="310" textLength="92.25" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="#f26324" clip-path="url(#mainstay)" visibility="hidden"><set attributeName="visibility" to="visible" begin="3.344s" fill="freeze"/>mainstay/</text>
     <g font-size="13" fill="#6e7681" visibility="hidden">
       <set attributeName="visibility" to="visible" begin="3.54s" fill="freeze"/>
       <text x="24" y="336">Server monitoring panel</text>
     </g>
-    <text x="24" y="384" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#3fb950" clip-path="url(#prompt)" xml:space="preserve">~ $ </text>
+    <text x="24" y="384" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#3fb950" clip-path="url(#prompt)" xml:space="preserve" visibility="hidden"><set attributeName="visibility" to="visible" begin="3.67s" fill="freeze"/>~ $ </text>
     <g visibility="hidden">
       <set attributeName="visibility" to="visible" begin="3.67s" fill="freeze"/>
       <rect x="65" y="369" width="10.25" height="19">

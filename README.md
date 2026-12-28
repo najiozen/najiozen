@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo, dowser, roost, conch and weir" width="100%">
+  <img src="assets/header.svg" alt="naji: ls ~/projects lists slipway, studiolo, dowser, roost, conch, weir and mainstay" width="100%">
 </p>
 
 <p align="center">
@@ -13,6 +13,16 @@
 ## Projects
 
 <table>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <a href="https://github.com/najiozen/mainstay"><img src="assets/projects/mainstay.png" alt="Mainstay logo" width="64" height="64"></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/najiozen/mainstay"><b>Mainstay</b></a><br>
+      Self-hosted server monitoring panel for Proxmox and VMware ESXi, with a map of what depends on what.<br>
+      <sub>Go · React · SQLite · Apache&#8209;2.0</sub>
+    </td>
+  </tr>
   <tr>
     <td width="96" align="center" valign="top">
       <a href="https://github.com/najiozen/slipway"><img src="assets/projects/slipway.png" alt="Slipway logo" width="64" height="64"></a>
